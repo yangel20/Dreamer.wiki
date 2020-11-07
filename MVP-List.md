@@ -18,6 +18,6 @@
 * users can comment on a photo
 * users can edit their comment
 
-6. Tags
+### 6. Tags
 * users will have the option to add a tag/delete on their photo
 * a tag could be use to search a photo with that specific tag
