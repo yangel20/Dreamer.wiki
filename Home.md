@@ -6,4 +6,4 @@
 
 [Schema](https://github.com/yangel20/Dreamer/wiki/Schema)
 
-[Sample state](https://github.com/yangel20/Dreamer/wiki/Schema)
+[Sample state](https://github.com/yangel20/Dreamer/wiki/sample-state)
