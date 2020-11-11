@@ -8,6 +8,6 @@
 
 **[Sample state](https://github.com/yangel20/Dreamer/wiki/sample-state)**
 
-**[Frontend routes and components]()**
+**[Frontend routes](https://github.com/yangel20/Dreamer/wiki/Frontend-routes)**
 
 **[Backend routes]()**
