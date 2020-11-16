@@ -7,16 +7,16 @@
 * can sign up login/logout
 
 ### 3. Photos(2 days)
-* users can upload/edit photos
+* users can upload/edit photos / delete photo
 * view photo in album or explore page
 
 ### 4. Albums(2 days)
-* users can create a album to store photos
+* users can create a album to store photos, and delete the album
 * albums hold many photos 
 
 ### 5. Comments(2 days)
 * users can comment on a photo
-* users can edit their comment
+* users can edit their comment, and delete their comment
 
 ### 6. Tags(2 days)
 * users will have the option to add a tag/delete on their photo
