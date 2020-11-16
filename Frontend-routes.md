@@ -1,6 +1,8 @@
 ### Home page
 * /
     - Splash
+        - Navbar
+        - footer
 
 ### Sessions
 * /login
