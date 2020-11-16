@@ -36,7 +36,7 @@
 |Column name|Data Type|Details|
 |---|---|---|
 |id|integer|not null, primary key|
-|head|string|not null|
+|title|string|not null|
 |user_id|string|not null, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
