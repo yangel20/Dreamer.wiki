@@ -2,6 +2,7 @@
 * /
     - Splash
         - Navbar
+          - image
         - footer
 
 ### Sessions
