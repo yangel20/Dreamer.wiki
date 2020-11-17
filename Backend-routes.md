@@ -32,3 +32,11 @@
 * **GET /api/users/:user_id/tags** - shows all the user's tags
 * **POST /api/tags** - creates a tag
 * **DELETE /api/tags/:id**	deletes tag
+
+### photo_albums
+* **POST /api/photo_album/album_id/photo_id** - puts a photo in album
+* **DELETE /api/photo_album/album_id/photo_id**	deletes photo in album
+
+### tagged_photos
+* **POST /api/tagged_photos/photo_id/tag_id** - creates a tag to that photo
+* **DELETE /api/photo_album/album_id/photo_id**	deletes a tag to that photo
